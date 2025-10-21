@@ -1,0 +1,12 @@
+please create x thanks
+please create y thanks
+please input x Enter number: thanks
+please input y Enter power: thanks
+please out x to the power of y : thanks
+please create z thanks
+please add z x thanks
+please while y > 1 thanks
+	please mult x z thanks
+	please sub y 1 thanks
+please endWhile thanks
+please out x thanks

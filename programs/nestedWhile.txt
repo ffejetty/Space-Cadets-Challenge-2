@@ -1,0 +1,20 @@
+please create x thanks
+please add x 10 thanks
+please while x > 0 thanks
+	please out x thanks
+	please create y thanks
+	please add y 3 thanks
+	please while y > 0 thanks
+		please out 	 im in the first nested loop! y thanks
+		please create z thanks
+		please sub z 3 thanks
+		please while z < 0 thanks
+			please out 	 	 im in the second nested loop! z thanks
+			please add z 1 thanks
+		please endWhile thanks
+		please sub y 1 thanks
+	please endWhile thanks
+	please sub x 1 thanks
+please endWhile thanks
+please out x thanks
+please out program over thanks

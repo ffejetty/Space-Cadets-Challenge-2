@@ -1,0 +1,13 @@
+please create num thanks
+please add num 56 thanks
+please create guess thanks
+please while guess != num thanks
+	please input guess Enter number: thanks
+	please if num < guess thanks
+		please out lower! thanks
+	please endIf thanks
+	please if num > guess thanks
+		please out higher! thanks
+	please endIf thanks
+please endWhile thanks
+please out Correct! The number was num thanks

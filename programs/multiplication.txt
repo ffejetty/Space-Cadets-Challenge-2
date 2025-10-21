@@ -1,0 +1,32 @@
+please create X thanks
+please incr X thanks
+please incr X thanks
+please create Y thanks
+please incr Y thanks
+please incr Y thanks
+please incr Y thanks
+please create Z thanks
+
+please listVars thanks
+
+please out Multiplying... thanks
+
+please while X != 0 thanks
+	please create W thanks
+
+	please while Y != 0 thanks
+		please incr Z thanks
+		please incr W thanks
+		please decr Y thanks
+	please endWhile thanks
+
+	please while W != 0 thanks
+		please incr Y thanks
+		please decr W thanks
+	please endWhile thanks
+
+	please decr X thanks
+
+please endWhile thanks
+
+please listVars thanks

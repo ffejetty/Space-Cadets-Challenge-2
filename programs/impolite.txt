@@ -1,0 +1,6 @@
+create x
+add x 10
+force while x > 0
+	out x
+	sub x 1
+force endWhile

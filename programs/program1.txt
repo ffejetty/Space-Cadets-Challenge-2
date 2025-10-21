@@ -1,0 +1,9 @@
+please create x thanks
+please create y thanks
+
+please incr x y thanks
+please incr x y thanks
+
+please mult x 12 thanks
+please div x y thanks
+please out 'x' is now x thanks

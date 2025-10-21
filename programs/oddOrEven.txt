@@ -1,0 +1,19 @@
+please create x thanks
+please input x Enter num: thanks
+please create y thanks
+please add y 2 thanks
+please create z thanks
+
+please while z < x thanks
+	please add z y thanks
+please endWhile thanks
+
+please create mod thanks
+please add mod z thanks
+please sub mod x thanks
+please if mod == 0 thanks
+	please out x is even! thanks
+	please quit thanks
+please endIf thanks
+
+please out x is odd! thanks

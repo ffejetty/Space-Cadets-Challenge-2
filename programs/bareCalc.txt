@@ -1,0 +1,175 @@
+please create cont thanks
+please incr cont thanks
+
+please while cont == 1 thanks
+	please create operation thanks
+	please out Choose Operation: thanks
+	please out 1- Addition thanks
+	please out 2- Subtraction thanks
+	please out 3- Multiplication thanks
+	please out 4- Division thanks
+	please out 5- Exponentiation thanks
+	please input operation - thanks
+	
+
+
+
+
+	please if operation == 1 thanks
+		please create x y thanks
+		please input x Num 1: thanks
+		please input y Num 2: thanks
+		
+		please out x + y = thanks
+
+		please while y > 0 thanks
+			please incr x thanks
+			please decr y thanks
+		please endWhile thanks
+
+		please out x thanks
+	please endIf thanks
+
+
+	
+
+
+	please if operation == 2 thanks
+		please create x y thanks
+		please input x Num 1: thanks
+		please input y Num 2: thanks
+		
+		please out x + y = thanks
+
+		please while y > 0 thanks
+			please decr x thanks
+			please decr y thanks
+		please endWhile thanks
+
+		please out x thanks
+	please endIf thanks
+
+
+
+
+
+	please if operation == 3 thanks
+		please create x y thanks
+		please input x Num 1: thanks
+		please input y Num 2: thanks
+		
+		please out x * y = thanks
+
+		please create z thanks
+		please while x > 0 thanks
+			please create w thanks
+			please while y > 0 thanks
+				please incr z thanks
+				please incr w thanks
+				please decr y thanks
+			please endWhile thanks
+
+			please while w > 0 thanks
+				please incr y thanks
+				please decr w thanks
+			please endWhile thanks
+			please decr x thanks
+		please endWhile thanks
+		
+		please out z thanks
+	please endIf thanks
+
+
+
+
+
+	please if operation == 4 thanks
+		please create x y z thanks
+		please input x Num 1: thanks
+		please input y Num 2: thanks
+		
+		please out x / y = thanks
+		
+	
+		please while x > y thanks
+			please create w thanks
+			please incr z thanks
+			please while y > 0 thanks
+				please decr x thanks
+				please incr w thanks
+				please decr y thanks
+			please endWhile thanks
+			
+			please while w > 0 thanks
+				please incr y thanks
+				please decr w thanks
+			please endWhile thanks
+		please endWhile thanks
+		
+		please create w thanks
+		please while x > 0 thanks
+			please incr w thanks
+			please decr x thanks
+		please endWhile thanks
+
+		please out z remainder w thanks
+
+	please endIf thanks
+
+
+
+
+
+	please if operation == 5 thanks
+		please create d e y thanks
+		please input e Base: thanks
+		please input y Exponent: thanks
+
+		please out e ^ y = thanks
+
+		please create c x thanks
+		please while e > 0 thanks
+			please incr c thanks
+			please incr x thanks
+			please decr e thanks
+		please endWhile thanks
+
+		please while y > 1 thanks
+			
+			please create a thanks
+			please create w thanks
+			please while c > 0 thanks
+				please incr a thanks
+				please decr c thanks
+			please endWhile thanks
+			
+			please while a > 0 thanks
+				please create d thanks
+				please while x > 0 thanks
+					please incr c thanks
+					please incr d thanks
+					please decr x thanks
+				please endWhile thanks
+
+				please while d > 0 thanks
+					please incr x thanks
+					please decr d thanks
+				please endWhile thanks
+
+				please decr a thanks
+			please endWhile thanks
+
+
+			please decr y thanks
+		please endWhile thanks
+		please out c thanks
+
+	please endIf thanks
+
+
+
+
+
+	please input cont Enter 1 to cont, 0 to end: thanks
+	please out thanks
+please endWhile thanks
